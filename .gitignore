@@ -40,6 +40,7 @@ pip-delete-this-directory.txt
 .idea/
 
 # VS Code
+.vscode/
 
 # macOS
 .DS_Store
@@ -51,6 +52,8 @@ Thumbs.db
 *.log
 
 # Environment files
+.env
+.env.*
 
 # Docker
 docker-compose.override.yml
@@ -73,5 +76,3 @@ build/
 .mypy_cache/
 coverage.xml
 htmlcov/
-config.bat
-node_modules
